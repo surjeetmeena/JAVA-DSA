@@ -19,6 +19,7 @@
 | [0078-subsets](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0088-merge-sorted-array/) | Easy |
+| [0090-subsets-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -117,6 +118,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0268-missing-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -236,4 +238,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->

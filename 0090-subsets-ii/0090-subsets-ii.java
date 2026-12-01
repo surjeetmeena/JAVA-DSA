@@ -10,15 +10,19 @@ class Solution {
     }
    void solve(List<List<Integer>>ans,List<Integer>temp,int index,int []nums){
         if(index>=nums.length){
-            if(!ans.contains(temp)){
+            
 
             ans.add(new ArrayList<>(temp));
-            }
+            
             return;
         }
         temp.add(nums[index]);
         solve(ans,temp,index+1,nums);
+
         temp.remove(temp.size()-1);
+        while(index+1<nums.length&&nums[index]==nums[index+1]){
+            index++;
+        }
         solve(ans,temp,index+1,nums);
     }
 }

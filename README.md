@@ -14,6 +14,7 @@
 | [0039-combination-sum](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0048-rotate-image](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0066-plus-one/) | Easy |
@@ -245,7 +246,12 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0039-combination-sum](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0040-combination-sum-ii/) | Medium |
+| [0051-n-queens](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0216-combination-sum-iii/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->

@@ -57,6 +57,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0205-isomorphic-strings](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0217-contains-duplicate/) | Easy |
@@ -185,6 +186,7 @@
 | [0008-string-to-integer-atoi](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0013-roman-to-integer](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0058-length-of-last-word](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -240,6 +242,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0039-combination-sum](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0078-subsets/) | Medium |

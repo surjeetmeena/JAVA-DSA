@@ -15,15 +15,10 @@ class Solution {
         if(head.next==null){
             return head;
         }
+        while(second!=null&&second.next!=null){
+            first=first.next;
+            second=second.next.next;
 
-        int count=0;
-        while(head!=null){
-            count++;
-            head=head.next;
-        }
-       // count=count/2;
-        for(int i=1; i<=count/2; i++){
-           first= first.next;
         }
        return first;
 

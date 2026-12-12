@@ -244,6 +244,7 @@
 | ------- | ------- |
 | [0050-powx-n](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0206-reverse-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -274,6 +275,7 @@
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0206-reverse-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 <!---LeetCode Topics End-->

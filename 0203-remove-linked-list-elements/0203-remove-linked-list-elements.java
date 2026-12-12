@@ -12,10 +12,10 @@ class Solution {
     public ListNode removeElements(ListNode head, int val) {
         ListNode temp=new ListNode(0);
         temp.next=head;
-        ListNode first=temp;
         if(head==null){
             return head;
         }
+        ListNode first=temp;
         ListNode second=head;
         while(second!=null){
             if(second.val==val){

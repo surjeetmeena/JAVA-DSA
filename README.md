@@ -116,6 +116,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0050-powx-n/) | Medium |
@@ -244,6 +245,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0206-reverse-linked-list/) | Easy |
@@ -275,6 +277,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |

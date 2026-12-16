@@ -9,22 +9,21 @@
  * }
  */
 class Solution {
- ListNode ans(ListNode head,ListNode pre,ListNode curr){
-    if(curr==null){
-        return pre;
-    }
-    ListNode next=curr.next;
-    curr.next=pre;
-    pre=curr;
-    curr=next;
-   return ans(head,pre,curr);
-
- }
     public ListNode reverseList(ListNode head) {
+        if(head==null||head.next==null){
+            return head;
+        }
         ListNode pre=null;
         ListNode curr=head;
-       ListNode ans= ans(head,pre,curr);
-       return ans;
-        
+        while(curr!=null){
+            ListNode next=curr.next;
+            curr.next=pre;
+            pre=curr;
+            curr=next;
+
+
+
+        }
+        return pre;
     }
 }

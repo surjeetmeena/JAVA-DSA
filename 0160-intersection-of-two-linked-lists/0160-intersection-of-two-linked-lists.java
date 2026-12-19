@@ -13,10 +13,13 @@ public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
         ListNode a=headA;
         ListNode b=headB;
-        while(a!=b){
-            a=(a==null)?headB:a.next;
-            b=(b==null)?headA:b.next;
+        for(a=headA; a!=null; a=a.next){
+            for(b=headB; b!=null; b=b.next){
+                if(a==b){
+                    return b;
+                }
+            }
         }
-        return a;
+        return null;
     }
 }

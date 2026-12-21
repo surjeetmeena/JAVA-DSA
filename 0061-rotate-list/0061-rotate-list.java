@@ -10,64 +10,32 @@
  */
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
-        if(k==0){
+        if(head==null){
             return head;
         }
-        if(head==null||head.next==null){
+        if(head.next==null){
             return head;
         }
-        ListNode temp=head;
-        int size=0;
-        while(temp!=null){
+        ListNode pont=head.next;
+        ListNode pre=head;
+        ListNode tail=head;
+        int size=1;
+        while(tail!=null&&tail.next!=null){
+            tail=tail.next;
             size++;
-            temp=temp.next;
         }
-        if(k>size){
+        if(size<k){
             k=k%size;
-            if(k==0){
-                return head;
-            }
         }
-        ListNode curr=head;
-        ListNode pre=null;
-        ListNode next=null;
-        while(curr!=null){
-            next=curr.next;
-            curr.next=pre;
-            pre=curr;
-            curr=next;
+        if(size==k){
+            return head;
         }
-        ListNode move=pre;
-        for(int i=1; i<k; i++){
-            move=move.next;
+        tail.next=head;
+        for(int i=1; i<size-k;i++){
+            pont=pont.next;
+            pre=pre.next;
         }
-        ListNode startss=move.next;//second list ka first node
-        move.next=null;//connection thod diya 
-
-        ListNode pre1=null;
-        ListNode next1=null;
-        ListNode curr1=pre;
-        while(curr1!=null){
-            next1=curr1.next;
-             curr1.next=pre1;
-             pre1=curr1;
-             curr1=next1;
-        }
-        ListNode pre2=null;
-        ListNode next2=null;
-        ListNode curr2=startss;
-        while(curr2!=null){
-            next2=curr2.next;
-            curr2.next=pre2;
-            pre2=curr2;
-            curr2=next2;
-        }
-        pre.next=pre2;
-        return pre1;
-        
-        
-
-
-        
+        pre.next=null;
+        return pont;
     }
 }

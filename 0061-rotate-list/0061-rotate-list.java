@@ -13,29 +13,29 @@ class Solution {
         if(head==null){
             return head;
         }
-        if(head.next==null){
+        if(head.next==null&&k==1){
+        
             return head;
         }
-        ListNode pont=head.next;
-        ListNode pre=head;
+
         ListNode tail=head;
         int size=1;
-        while(tail!=null&&tail.next!=null){
+        while(tail.next!=null){
             tail=tail.next;
             size++;
         }
-        if(size<k){
-            k=k%size;
-        }
-        if(size==k){
+        if(k==size){
             return head;
         }
-        tail.next=head;
-        for(int i=1; i<size-k;i++){
-            pont=pont.next;
-            pre=pre.next;
+        if(k>size){
+            k=k%size;
         }
-        pre.next=null;
-        return pont;
+        tail.next=head;
+        for(int i=1; i<size-k; i++){
+            head=head.next;
+        }
+        ListNode nhead=head.next;
+        head.next=null;
+        return nhead;
     }
 }

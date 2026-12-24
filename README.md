@@ -94,6 +94,7 @@
 | [0283-move-zeroes](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0344-reverse-string/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
@@ -184,6 +185,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
+| [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0867-transpose-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0867-transpose-matrix/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
@@ -222,6 +224,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0796-rotate-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0796-rotate-string/) | Easy |
+| [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -246,6 +249,7 @@
 | [0020-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
+| [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |

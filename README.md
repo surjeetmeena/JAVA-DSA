@@ -42,6 +42,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0724-find-pivot-index/) | Easy |
@@ -182,6 +183,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0054-spiral-matrix/) | Medium |
+| [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0867-transpose-matrix/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
@@ -243,6 +245,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |

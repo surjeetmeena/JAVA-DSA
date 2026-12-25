@@ -1,20 +1,17 @@
-class Solution {//easy h pr mere se nahi huaa
+class Solution {
     public int minAddToMakeValid(String s) {
-        int open=0;
-        int close=0;
-        int n=s.length();
-        for(int i=0; i<n; i++){
-            char ch=s.charAt(i);
+        Deque<Character>st=new ArrayDeque<>();
+        for(char ch:s.toCharArray()){
             if(ch=='('){
-                open++;
+                st.push(ch);
             }else{
-                if(open>0){
-                    open--;
+                if(!st.isEmpty()&&st.peek()=='('){
+                    st.pop();
                 }else{
-                    close++;
+                    st.push(ch);
                 }
             }
         }
-        return open+close;
+        return st.size();
     }
 }

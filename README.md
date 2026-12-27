@@ -223,6 +223,7 @@
 | [0205-isomorphic-strings](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0344-reverse-string/) | Easy |
+| [0394-decode-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0394-decode-string/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0796-rotate-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0796-rotate-string/) | Easy |
@@ -253,6 +254,7 @@
 | [0020-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0394-decode-string/) | Medium |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -281,6 +283,7 @@
 | [0203-remove-linked-list-elements](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0394-decode-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0394-decode-string/) | Medium |
 | [0509-fibonacci-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |

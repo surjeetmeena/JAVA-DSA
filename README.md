@@ -40,6 +40,7 @@
 | [0414-third-maximum-number](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0414-third-maximum-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -259,6 +260,7 @@
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0394-decode-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
@@ -347,5 +349,6 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->

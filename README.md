@@ -48,6 +48,7 @@
 | [0704-binary-search](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0724-find-pivot-index/) | Easy |
+| [0735-asteroid-collision](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0867-transpose-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0867-transpose-matrix/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
@@ -190,6 +191,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
+| [0735-asteroid-collision](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0867-transpose-matrix](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0867-transpose-matrix/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -262,6 +264,7 @@
 | [0496-next-greater-element-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0682-baseball-game](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
+| [0735-asteroid-collision](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |

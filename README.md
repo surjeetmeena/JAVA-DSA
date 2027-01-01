@@ -57,6 +57,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2500-delete-greatest-value-in-each-row](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2500-delete-greatest-value-in-each-row/) | Easy |
 ## Hash Table
@@ -274,6 +275,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -357,6 +359,7 @@
 | [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/surjeetmeena/JAVA-DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |

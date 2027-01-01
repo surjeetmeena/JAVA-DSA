@@ -4,7 +4,7 @@ class Solution {
         long ans=0;
         for(int i=0; i<n; i++){
             int lo=nums[i],hi=nums[i];
-            for(int j=i+1; j<n; j++){
+            for(int j=i; j<n; j++){
                 lo=Math.min(lo,nums[j]);
                 hi=Math.max(hi,nums[j]);
                 ans=ans+(hi-lo);

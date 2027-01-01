@@ -186,6 +186,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -267,6 +268,7 @@
 | [0735-asteroid-collision](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
+| [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1003-check-if-word-is-valid-after-substitutions/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -354,4 +356,9 @@
 | [0496-next-greater-element-i](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0739-daily-temperatures/) | Medium |
+| [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->

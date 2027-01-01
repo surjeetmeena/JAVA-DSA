@@ -186,6 +186,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0155-min-stack/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0901-online-stock-span](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0901-online-stock-span/) | Medium |
 ## Simulation
@@ -263,6 +264,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0155-min-stack](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0394-decode-string/) | Medium |
 | [0402-remove-k-digits](https://github.com/surjeetmeena/JAVA-DSA/tree/main/0402-remove-k-digits/) | Medium |
